@@ -1,8 +1,8 @@
 ﻿-- discord.gg/syncrypt
 
-loadstring(game:HttpGet("CORE FILE HERE"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mudwo/RDZMAIN/refs/heads/main/core.lua"))()
 
-local v1 = loadstring(game:HttpGet("UI FILE" HERE))():MakeWindow({
+local v1 = loadstring(game:HttpGet("https://raw.githubusercontent.com/mudwo/RDZMAIN/refs/heads/main/ui.lua"))():MakeWindow({
 	Title = "Redz Hub : Blox Fruits",
 	SubTitle = " ",
 	SaveFolder = "oknaiget.json"
